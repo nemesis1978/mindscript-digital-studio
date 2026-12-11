@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mindscript-digital-studio.netlify.app/sitemap.xml
+Sitemap: https://mindscript-digital-studio.pages.dev/sitemap.xml
