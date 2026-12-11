@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/servizi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/servizi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/servizi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/servizi.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/servizi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/servizi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/servizi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/servizi.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/lavori.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/lavori.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/lavori.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/lavori.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/lavori.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/lavori.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/lavori.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/lavori.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/metodo.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/metodo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/metodo.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/metodo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/studio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/studio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/studio.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/studio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/studio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/studio.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/contatti.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mindscript-digital-studio.netlify.app/en/contatti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mindscript-digital-studio.netlify.app/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mindscript-digital-studio.netlify.app/en/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mindscript-digital-studio.netlify.app/contatti.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+    <url><loc>https://mindscript-digital-studio.netlify.app/privacy.html</loc></url>
+  <url><loc>https://mindscript-digital-studio.netlify.app/cookie.html</loc></url>
+  <url><loc>https://mindscript-digital-studio.netlify.app/en/privacy.html</loc></url>
+  <url><loc>https://mindscript-digital-studio.netlify.app/en/cookie.html</loc></url>
+</urlset>
